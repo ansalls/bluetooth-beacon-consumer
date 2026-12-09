@@ -1,5 +1,5 @@
-# Prefer the build directory configured on D:.
-# Cargo uses the local target directory when the optional file is unavailable.
+# Keep Cargo's build cache on D: when it's set up (the included file sets build-dir).
+# Built programs stay in target/, so they still run with the drive disconnected.
 include = [
     { path = "D:/EpicSource/Cargo/config/bluetooth-beacon-consumer.toml", optional = true },
 ]
