@@ -1,0 +1,5 @@
+# Prefer the build directory configured on D:.
+# Cargo uses the local target directory when the optional file is unavailable.
+include = [
+    { path = "D:/EpicSource/Cargo/config/bluetooth-beacon-consumer.toml", optional = true },
+]
